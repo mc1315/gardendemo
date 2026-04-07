@@ -1,0 +1,49 @@
+body {
+    font-family: "Roboto", sans-serif;
+    color: darkolivegreen;
+    background-color: seashell;
+}
+
+a {
+    color: darkolivegreen;
+}
+
+a:hover {
+    color: olive;
+}
+
+.mono {
+    font-family: "Roboto Mono", monospace;
+    text-transform: uppercase;
+}
+
+header {
+    text-align: center;
+    padding: 5px 0px 30px 0px;
+} 
+
+a h1 {
+    font-size: 250%;
+}
+
+nav a {
+    margin: 10px;
+}
+
+img {
+    width: 1000px;
+    margin: 10px auto;
+    display: block;
+    padding-bottom: 25px;
+}
+
+div {
+    width: 1250px;
+    margin: auto;
+    text-align: justify;
+}
+
+footer {
+    text-align: center;
+    padding-top: 10px;
+}
